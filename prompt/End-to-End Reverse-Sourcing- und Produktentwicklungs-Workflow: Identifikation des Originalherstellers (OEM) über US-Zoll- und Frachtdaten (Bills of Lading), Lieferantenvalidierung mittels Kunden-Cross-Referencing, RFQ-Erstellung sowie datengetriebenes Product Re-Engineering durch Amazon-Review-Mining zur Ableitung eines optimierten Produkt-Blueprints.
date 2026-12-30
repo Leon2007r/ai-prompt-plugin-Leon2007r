@@ -1,0 +1,8 @@
+
+DE: End-to-End Reverse-Sourcing- und Produktentwicklungs-Workflow: Identifikation des Originalherstellers (OEM) über US-Zoll- und Frachtdaten (Bills of Lading), Lieferantenvalidierung mittels Kunden-Cross-Referencing, RFQ-Erstellung sowie datengetriebenes Product Re-Engineering durch Amazon-Review-Mining zur Ableitung eines optimierten Produkt-Blueprints.
+
+End-to-end reverse-sourcing and product-development workflow: identifying the underlying OEM via US customs and Bill of Lading records, supplier vetting through multi-brand cross-referencing, RFQ drafting, and sentiment-driven Product Re-Engineering via Amazon review scraping to output an improved product blueprint.
+
+###
+Act as a sourcing specialist. Given [brand/product name], research publicly available US import/shipping records to identify the exact manufacturing factory. Cross-reference multiple brands using the same factory to verify reliability. Then draft a professional inquiry email to the factory requesting quotes for manufacturing a similar product at our specifications. Next, scrape Amazon reviews of the original product, categorize customer complaints, and use those insights plus product photos to create an improved product blueprint. Output the factory contact info, draft email, and product blueprint
+###
